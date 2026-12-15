@@ -1,0 +1,14 @@
+# Java / Maven / IntelliJ
+target/
+.idea/
+*.iml
+*.log
+
+# React / Node
+node_modules/
+build/
+dist/
+
+# Environment & Secrets
+.env
+application-local.properties
